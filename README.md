@@ -42,25 +42,16 @@ https://github.com/user-attachments/assets/40e75577-df21-4b84-9b42-00ffaf43102d
 -   A video playback page that streams stored recordings.
 
 ## Technology stack
-
-  -----------------------------------------------------------------------
-  Component                           Technologies
-  ----------------------------------- -----------------------------------
-  Desktop application                 Rust, Slint
-
-  Screen and audio capture            `scap`, CPAL
-
-  Encoding and media processing       FFmpeg / `ffmpeg-next`, `rubato`
-
-  Web application                     ASP.NET Core 8, Razor Pages
-
-  Authentication and authorization    ASP.NET Core Identity, OpenIddict,
-                                      OAuth 2.0 / OpenID Connect
-
-  Data access                         Entity Framework Core, SQL Server
-                                      LocalDB
-
-  Front-end styling                   Tailwind CSS v4
+  
+  |Component                           |Technologies|
+  |----------------------------------- |-----------------------------------|
+  |Desktop application                 |Rust, Slint|
+  |Screen and audio capture            |scap, CPAL|
+  |Encoding and media processing       |FFmpeg / ffmpeg-next, rubato|
+  |Web application                     |ASP.NET Core 8, Razor Pages|
+  |Authentication and authorization    |ASP.NET Core Identity, OpenIddict,OAuth 2.0 / OpenID Connect|
+  |Data access                         |Entity Framework Core, SQL Server LocalDB|
+  |Front-end styling                   |Tailwind CSS v4|
   -----------------------------------------------------------------------
 
 ## Architecture overview
